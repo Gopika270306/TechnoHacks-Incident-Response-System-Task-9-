@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Incident Response System</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Cyber Incident Response System</h1>
+
+<form method="POST">
+
+<label>Incident Type</label>
+
+<select name="incident_type">
+
+<option>Phishing</option>
+<option>Malware</option>
+<option>Ransomware</option>
+<option>Data Breach</option>
+
+</select>
+
+<label>Severity</label>
+
+<select name="severity">
+
+<option>Low</option>
+<option>Medium</option>
+<option>High</option>
+<option>Critical</option>
+
+</select>
+
+<textarea
+name="description"
+placeholder="Describe the incident"
+required></textarea>
+
+<button type="submit">
+Submit Incident
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

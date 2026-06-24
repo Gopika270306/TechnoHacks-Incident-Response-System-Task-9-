@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Incident Dashboard</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Incident Dashboard</h1>
+
+<table>
+
+<tr>
+<th>ID</th>
+<th>Type</th>
+<th>Severity</th>
+<th>Description</th>
+</tr>
+
+{% for row in incidents %}
+
+<tr>
+<td>{{ row[0] }}</td>
+<td>{{ row[1] }}</td>
+<td>{{ row[2] }}</td>
+<td>{{ row[3] }}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+<a href="/">Add New Incident</a>
+
+</div>
+
+</body>
+</html>
